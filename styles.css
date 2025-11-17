@@ -1,0 +1,111 @@
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #f4f4f4, #e9ecef);
+    margin: 0;
+    padding: 40px;
+}
+
+.container {
+    max-width: 480px;
+    margin: auto;
+    background: #ffffff;
+    padding: 28px;
+    border-radius: 14px;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.15);
+    border-top: 6px solid #007bff;
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #333;
+}
+
+/* Línea de banderas decorativas */
+.flags {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    margin-bottom: 18px;
+}
+
+.flag {
+    width: 40px;
+    height: 28px;
+    border-radius: 4px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+}
+
+/* PYG Paraguay */
+.flag.py {
+    background: linear-gradient(to bottom, #002868 33%, #ffffff 33%, #ffffff 66%, #ce1126 66%);
+}
+
+/* ARS Argentina */
+.flag.ar {
+    background: linear-gradient(to bottom, #74acdf 33%, #ffffff 33%, #ffffff 66%, #74acdf 66%);
+}
+
+/* BRL Brasil */
+.flag.br {
+    background: linear-gradient(to bottom, #009b3a, #009b3a);
+    position: relative;
+}
+.flag.br::after {
+    content: "";
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%) rotate(30deg);
+    width: 26px;
+    height: 18px;
+    background: #ffdf00;
+    border-radius: 2px;
+}
+
+input {
+    width: 100%;
+    padding: 12px;
+    border: 2px solid #bbb;
+    border-radius: 8px;
+    font-size: 16px;
+    margin-top: 8px;
+    transition: 0.3s ease;
+}
+
+input:focus {
+    border-color: #007bff;
+    background: #f0f8ff;
+    outline: none;
+}
+
+button {
+    width: 100%;
+    padding: 14px;
+    margin-top: 14px;
+    background: #007bff;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 17px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+button:hover {
+    background: #0056b3;
+    transform: scale(1.03);
+}
+
+#resultado {
+    margin-top: 20px;
+    padding: 18px;
+    background: #e9ffe9;
+    border-left: 6px solid #28a745;
+    border-radius: 8px;
+    font-size: 18px;
+    font-weight: bold;
+    color: #155724;
+    box-shadow: inset 0 0 6px rgba(0, 0, 0, 0.1);
+}

@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Conversor de USD</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 40px;
+        }
+        .container {
+            max-width: 400px;
+            margin: auto;
+        }
+        input, button {
+            width: 100%;
+            padding: 10px;
+            margin: 10px 0;
+        }
+        #resultado {
+            margin-top: 20px;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Conversor de Moneda</h1>
+
+        <p>Esta herramienta utiliza una API para convertir montos en dólares (USD) a otras monedas en tiempo real.</p>
+
+        <label for="monto">Ingrese el monto en USD:</label>
+        <input type="number" id="monto" placeholder="Ej: 100" />
+
+        <button onclick="convertir()">Convertir</button>
+
+        <div id="resultado"></div>
+    </div>
+
+    <script>
+        function convertir() {
+            const monto = document.getElementById("monto").value;
+            const resultado = document.getElementById("resultado");
+
+            if (!monto || monto <= 0) {
+                resultado.textContent = "Por favor ingrese un monto válido.";
+                return;
+            }
+
+            // Ejemplo de conversión manual (puede reemplazarse luego por una API real)
+            const tasaEjemplo = 7300; // Ejemplo: USD a PYG
+            const convertido = monto * tasaEjemplo;
+
+            resultado.textContent = `USD ${monto} = PYG ${convertido.toLocaleString()}`;
+        
+        }
+    </script>
+    <script src="script.js"></script>
+
+</body>
+</html>
